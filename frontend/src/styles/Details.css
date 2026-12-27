@@ -57,6 +57,10 @@
 }
 
 /* ── Body rows ── */
+
+
+
+
 .details_table tbody tr {
   border-bottom: 1px solid #f0ebe3;
   transition: background 0.15s;
@@ -75,6 +79,7 @@
 }
 
 /* Date column — monospace */
+
 .details_table tbody td:first-child {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.8rem;
@@ -83,6 +88,10 @@
 }
 
 /* Amount column — monospace + right-align */
+
+
+
+
 .details_table tbody td:last-child {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.9rem;
@@ -91,6 +100,7 @@
 }
 
 /* Payment row — green tint */
+
 .details_table tbody tr.payment-row {
   background: #f4faf6;
 }
