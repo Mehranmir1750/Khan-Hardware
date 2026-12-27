@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 /* ── Page wrapper ── */
+
+
 .detail_component {
   width: 100%;
   max-width: 680px;
@@ -9,6 +11,8 @@
 }
 
 /* ── Heading ── */
+
+
 .detail_heading {
   font-family: 'Playfair Display', serif;
   font-size: 1.5rem;
@@ -19,6 +23,7 @@
 }
 
 /* ── Table card ── */
+
 .details_table {
   width: 100%;
   border-collapse: collapse;
@@ -30,6 +35,11 @@
 }
 
 /* ── Header ── */
+
+
+
+
+
 .details_table thead tr {
   background: #faf6f0;
   border-bottom: 1.5px solid #e2d9cc;
