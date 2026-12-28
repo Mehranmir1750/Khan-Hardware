@@ -1,5 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import "../styles/Login.css"
+
+
 import { FaArrowLeft } from "react-icons/fa";
 import { useState } from "react";
  import axios from "axios";
@@ -25,6 +27,7 @@ const adminCheck = async () => {
     localStorage.setItem("token", response.data.token);
     navigate("/admin-dashboard");
   } catch (err) {
+   
     alert("Enter correct details");
   }
 };
@@ -44,6 +47,7 @@ const adminCheck = async () => {
         
         
                     <h2 className="admin_navbar_heading">Khan Hardware</h2>
+          
                     <span className="admin_address">Near Florence Hospital,Chanapora</span>
                     <span className="admin_contact">Contact: 9797742444</span>
         
@@ -58,6 +62,7 @@ const adminCheck = async () => {
 
                     placeholder="Enter username or email"
                     value={username}
+                     
                     onChange={(e) => setUsername(e.target.value)}
                      
                      ></input>
