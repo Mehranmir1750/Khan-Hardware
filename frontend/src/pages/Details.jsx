@@ -1,8 +1,12 @@
 import Navbar from "../components/Navbar";
+
+
 import "../styles/Details.css"
 
 
 import { useEffect, useState } from "react";
+
+
 import { useParams } from "react-router-dom";
 
 
@@ -24,6 +28,7 @@ const getTransactions = async () => {
   try {
 
     const response = await axios.get(
+      
       `${import.meta.env.VITE_API_URL}/transaction/customer/${id}`,
       {
         headers: {
